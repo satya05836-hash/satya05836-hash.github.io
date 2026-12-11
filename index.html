@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Satya Prakash — DevSecOps &amp; Azure Cloud Infrastructure Engineer. Modular Terraform IaC, Enterprise Policy as Code (EPAC), Zero-Public-Exposure Private Endpoints, CI/CD Automation, and DR.">
+  <title>Satya Prakash | DevSecOps &amp; Azure Cloud Infrastructure Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050811'/%3E%3Cpath d='M16 44L32 14L48 44H39L32 30L25 44H16Z' fill='%2306B6D4'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%2310B981'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Satya Prakash Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">SATYA<span class="brand-accent">.DEVSECOPS</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#topology">Architecture</a></li>
+          <li><a href="#pipeline">DevSecOps</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Arsenal</a></li>
+          <li><a href="#repos">Repositories</a></li>
+          <li><a href="#contact">Connect</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost" id="btn-print-resume">Print Resume</button>
+        <a href="mailto:satya05836@gmail.com" class="btn btn-primary">Hire / Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- HERO HUD -->
+    <section id="top" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>NOIDA, INDIA · 6+ YRS AZURE DEVSECOPS · 11+ YRS IT &amp; NETWORKS</span>
+          </div>
+
+          <h1>Satya Prakash</h1>
+          <p class="hero-subtitle">
+            DevSecOps Engineer · Cloud Infrastructure (Azure) · Terraform IaC &amp; EPAC · Network &amp; Security
+          </p>
+          <p class="hero-lead">
+            Architecting CAF-aligned Azure Landing Zones, automating Enterprise Policy as Code (EPAC), locking PaaS workloads behind zero-public-exposure Private Endpoints, and delivering zero-downtime CI/CD pipelines.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#topology" class="btn btn-primary">Explore Azure Blueprint</a>
+            <a href="https://github.com/satya05836-hash" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub @satya05836-hash</a>
+            <a href="https://www.linkedin.com/in/satya-prakash-saxena" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-card">
+              <dt>Cloud &amp; DevSecOps</dt>
+              <dd>6+ Yrs Azure</dd>
+            </div>
+            <div class="metric-card">
+              <dt>Network Foundation</dt>
+              <dd>5+ Yrs Core NOC</dd>
+            </div>
+            <div class="metric-card">
+              <dt>Security Posture</dt>
+              <dd>0 Public PaaS</dd>
+            </div>
+            <div class="metric-card">
+              <dt>Policy Governance</dt>
+              <dd>EPAC + Terraform</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- INTERACTIVE TERMINAL SIMULATOR -->
+        <aside class="terminal-panel" aria-label="Interactive DevSecOps Command Terminal">
+          <div class="terminal-chrome">
+            <div class="chrome-dots" aria-hidden="true">
+              <span class="dot-red"></span>
+              <span class="dot-amber"></span>
+              <span class="dot-green"></span>
+            </div>
+            <span class="chrome-title">satya@azure-caf: ~/devsecops-hud</span>
+          </div>
+
+          <div class="terminal-presets" role="group" aria-label="Quick terminal commands">
+            <button type="button" class="chip is-active" data-cmd="whoami">whoami</button>
+            <button type="button" class="chip" data-cmd="epac --plan">epac --plan</button>
+            <button type="button" class="chip" data-cmd="terraform --state">terraform --state</button>
+            <button type="button" class="chip" data-cmd="secops --gates">secops --gates</button>
+            <button type="button" class="chip" data-cmd="dr --failover">dr --failover</button>
+            <button type="button" class="chip" data-cmd="contact">contact</button>
+          </div>
+
+          <pre id="terminal-output" class="terminal-output" role="region" aria-label="Terminal command output" aria-live="polite" tabindex="0"><code></code></pre>
+
+          <form id="terminal-form" class="terminal-input-row">
+            <label for="terminal-cmd" class="visually-hidden">Run terminal command</label>
+            <span class="prompt-prefix" aria-hidden="true">$</span>
+            <input id="terminal-cmd" type="text" placeholder="Type help, whoami, epac --plan, dr --failover..." autocomplete="off" spellcheck="false">
+            <button type="submit" class="btn btn-run">Run</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AZURE ARCHITECTURE TOPOLOGY -->
+    <section id="topology" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">01 // INTERACTIVE CLOUD TOPOLOGY</p>
+          <h2>Enterprise Azure Landing Zone &amp; Zero-Trust Blueprint</h2>
+          <p class="section-desc">
+            Select any layer or service node below to inspect the exact Terraform, EPAC, networking, and security controls engineered across production environments.
+          </p>
+        </div>
+
+        <div class="topology-workspace">
+          <div class="topology-diagram" role="tablist" aria-label="Azure architecture components">
+            <div class="topo-zone topo-gov">
+              <span class="zone-label">GOVERNANCE &amp; IDENTITY CONTROL PLANE</span>
+              <div class="node-row">
+                <button type="button" role="tab" aria-selected="true" class="topo-node is-selected" data-node="epac">
+                  <strong>EPAC Policy as Code</strong>
+                  <span>PowerShell + Azure DevOps CI/CD</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="topo-node" data-node="identity">
+                  <strong>Entra ID · MFA · PIM</strong>
+                  <span>Custom Least-Privilege RBAC</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="topo-node" data-node="terraform">
+                  <strong>Modular Terraform IaC</strong>
+                  <span>Remote State + Workspaces</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="topo-zone topo-hub">
+              <span class="zone-label">CONNECTIVITY HUB VNET</span>
+              <div class="node-row">
+                <button type="button" role="tab" aria-selected="false" class="topo-node" data-node="edge">
+                  <strong>Front Door &amp; AppGW</strong>
+                  <span>Traffic Manager · Load Balancer</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="topo-node" data-node="bastion">
+                  <strong>Bastion · VPN · NSG</strong>
+                  <span>Private DNS &amp; Zero-RDP/SSH</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="topo-zone topo-spoke">
+              <span class="zone-label">SPOKE WORKLOADS &amp; RESILIENCE</span>
+              <div class="node-row">
+                <button type="button" role="tab" aria-selected="false" class="topo-node" data-node="private-paas">
+                  <strong>Zero-Exposure PaaS</strong>
+                  <span>Azure SQL · Key Vault · ACR · Storage</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="topo-node" data-node="dr">
+                  <strong>ASR &amp; Azure Backup</strong>
+                  <span>Recovery Vault · RTO/RPO SLA</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="topo-node" data-node="observability">
+                  <strong>Unified Observability</strong>
+                  <span>Prometheus · Grafana · Az Monitor</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <article id="node-inspector" class="inspector-panel" role="tabpanel" aria-live="polite">
+            <!-- Hydrated by app.js -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHIFT-LEFT DEVSECOPS PIPELINE -->
+    <section id="pipeline" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">02 // CI/CD &amp; SHIFT-LEFT SECURITY</p>
+          <h2>DevSecOps Release Pipeline Architecture</h2>
+          <p class="section-desc">
+            Migrated classic pipelines to standardized Azure DevOps YAML &amp; GitHub Actions templates with automated SAST, secret scanning, and EPAC policy guardrails.
+          </p>
+        </div>
+
+        <ol class="pipeline-track" id="pipeline-track">
+          <li>
+            <button type="button" class="stage-card is-active" data-stage="0">
+              <span class="stage-num">STAGE 01</span>
+              <h3>Git &amp; PR Governance</h3>
+              <p>Azure Repos / GitHub branching + JIRA traceability</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="stage-card" data-stage="1">
+              <span class="stage-num">STAGE 02</span>
+              <h3>Secret Scanning</h3>
+              <p>GitLeaks &amp; TruffleHog pre-apply credential checks</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="stage-card" data-stage="2">
+              <span class="stage-num">STAGE 03</span>
+              <h3>SAST &amp; IaC Lint</h3>
+              <p>SonarQube, Checkmarx &amp; Terraform fmt/validate</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="stage-card" data-stage="3">
+              <span class="stage-num">STAGE 04</span>
+              <h3>EPAC Policy Plan</h3>
+              <p>Multi-MG initiatives, assignments &amp; peer review</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="stage-card" data-stage="4">
+              <span class="stage-num">STAGE 05</span>
+              <h3>Automated Release</h3>
+              <p>Terraform Apply, Ansible &amp; Docker/AKS Helm</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="stage-card" data-stage="5">
+              <span class="stage-num">STAGE 06</span>
+              <h3>Telemetry &amp; DR</h3>
+              <p>Prometheus, Grafana, Azure Monitor &amp; App Insights</p>
+            </button>
+          </li>
+        </ol>
+
+        <div id="stage-detail" class="stage-detail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & KEY PROJECTS -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head head-row">
+          <div>
+            <p class="eyebrow">03 // 11+ YEARS ENGINEERING TIMELINE</p>
+            <h2>Experience &amp; Enterprise Delivery</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter career timeline">
+            <button type="button" class="filter-btn is-active" data-filter="all">All (2014–2026)</button>
+            <button type="button" class="filter-btn" data-filter="cloud">Cloud &amp; DevSecOps</button>
+            <button type="button" class="filter-btn" data-filter="network">Network Roots</button>
+            <button type="button" class="filter-btn" data-filter="projects">Key Projects</button>
+          </div>
+        </div>
+
+        <div id="timeline-grid" class="timeline-grid">
+          <article class="exp-card" data-category="cloud">
+            <div class="exp-meta">
+              <span class="badge-period">Feb 2023 – Aug 2026</span>
+              <span class="badge-domain">Cloud &amp; DevSecOps</span>
+            </div>
+            <h3>DevOps Engineer — Ericsson, Noida</h3>
+            <ul>
+              <li>Engineered modular <strong>Terraform</strong> solutions (remote state management, workspaces, reusable variables) to automate Landing Zone provisioning across environments.</li>
+              <li>Architected core Azure services: <strong>Entra ID, MFA, PIM, RBAC, Management Groups, Azure Policy, VNet Hub-Spoke, NSG, Load Balancer, Application Gateway, Front Door, Traffic Manager, Bastion, VPN Gateway, Private Endpoints/DNS</strong>.</li>
+              <li>Implemented <strong>Enterprise Azure Policy as Code (EPAC)</strong> using PowerShell &amp; Azure DevOps CI/CD pipelines across multi-environment Management Groups, eliminating configuration drift.</li>
+              <li>Provisioned cloud &amp; hybrid infrastructure using <strong>Terraform &amp; Ansible</strong>; maintained <strong>Azure DevOps / Azure Pipelines</strong> integrated with Git, GitHub, Azure Repos, and JIRA.</li>
+              <li>Secured PaaS &amp; data services (<strong>Azure SQL, Key Vault, ACR, Storage Accounts</strong>) entirely behind Private Endpoints for zero-public-exposure architecture.</li>
+              <li>Implemented DR strategies (<strong>Azure Site Recovery, Azure Backup, Traffic Manager, Front Door</strong>) with defined RTO/RPO targets and least-privilege RBAC.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" data-category="cloud">
+            <div class="exp-meta">
+              <span class="badge-period">Jun 2020 – Jan 2023</span>
+              <span class="badge-domain">Cloud Engineering</span>
+            </div>
+            <h3>Cloud Engineer — Huawei GSC Bangalore (Avacend Payroll)</h3>
+            <ul>
+              <li>Designed and managed scalable <strong>Azure</strong> cloud infrastructure for enterprise clients supporting high-availability production workloads.</li>
+              <li>Built and maintained CI/CD pipelines across <strong>Jenkins, Azure DevOps, and GitHub Actions</strong>, reducing deployment turnaround.</li>
+              <li>Automated infrastructure provisioning through <strong>Terraform</strong> IaC practices, cutting manual configuration effort across environments.</li>
+              <li>Managed containerized workloads using <strong>Docker</strong> with exposure to <strong>Kubernetes</strong> orchestration, HA, DR, and backup strategies.</li>
+              <li>Implemented monitoring and alerting via <strong>Prometheus, Grafana, and Azure Monitor</strong>, improving incident response times.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" data-category="network">
+            <div class="exp-meta">
+              <span class="badge-period">Dec 2017 – Jul 2019</span>
+              <span class="badge-domain">Network Integration</span>
+            </div>
+            <h3>Integration Engineer — Huawei India PMO (Manpower Payroll)</h3>
+            <ul>
+              <li>Led software upgrades, remote configuration changes, and system integrations across large-scale distributed network infrastructure under strict change-management controls.</li>
+              <li>Delivered L2 technical support for migrated/integrated sites and executed acceptance testing before production handover.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" data-category="network">
+            <div class="exp-meta">
+              <span class="badge-period">Dec 2014 – Jul 2017</span>
+              <span class="badge-domain">Core Networking</span>
+            </div>
+            <h3>Network Engineer — Olwen Tech (2016–2017) &amp; Nutek India, Delhi (2014–2016)</h3>
+            <ul>
+              <li><strong>Olwen Tech:</strong> Multi-vendor network integration, commissioning, hardware/software rollouts, parameter validation, and L2/L3 fault optimization.</li>
+              <li><strong>Nutek India:</strong> Core network operations, route monitoring, data backups/transfers, and fault coordination across NOC, transmission, core, and field teams.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card project-highlight" data-category="projects">
+            <div class="exp-meta">
+              <span class="badge-period">Ericsson · Key Project</span>
+              <span class="badge-domain">Landing Zone + EPAC</span>
+            </div>
+            <h3>Enterprise Azure Landing Zone Implementation</h3>
+            <ul>
+              <li>CAF-aligned Management Groups, Subscription hierarchy, Hub-Spoke networking, and automated EPAC governance for multiple enterprise workloads.</li>
+              <li>Modular Terraform (remote state, workspaces, reusable modules) paired with zero-public-exposure Private Endpoints for Azure SQL, Storage Accounts, and ACR.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card project-highlight" data-category="projects">
+            <div class="exp-meta">
+              <span class="badge-period">Ericsson &amp; Huawei GSC · Key Projects</span>
+              <span class="badge-domain">DR &amp; CI/CD Modernization</span>
+            </div>
+            <h3>Backup/DR Automation &amp; CI/CD Modernization</h3>
+            <ul>
+              <li><strong>DR Automation (Ericsson):</strong> Azure Site Recovery, Azure Backup, and Recovery Services Vault with Terraform-automated VM backup policies and failover testing.</li>
+              <li><strong>Pipeline Modernization (Huawei GSC):</strong> Migrated classic release pipelines to Azure DevOps &amp; GitHub Actions with SonarQube, Checkmarx, GitLeaks, TruffleHog, and Grafana/Prometheus telemetry.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL ARSENAL -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">04 // TECHNICAL ARSENAL</p>
+          <h2>Core Skills &amp; Engineering Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Cloud Platforms</h3>
+            <ul class="tag-list">
+              <li>Microsoft Azure</li><li>AWS</li><li>GCP</li><li>CAF Landing Zones</li><li>Management Groups</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>IaC &amp; Governance</h3>
+            <ul class="tag-list">
+              <li>Terraform</li><li>ARM Templates</li><li>EPAC (Policy as Code)</li><li>Azure Policy</li><li>Remote State &amp; Workspaces</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>CI/CD &amp; Version Control</h3>
+            <ul class="tag-list">
+              <li>Azure DevOps</li><li>Azure Pipelines</li><li>GitHub Actions</li><li>Jenkins</li><li>Git &amp; Azure Repos</li><li>Jira</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Security &amp; DevSecOps</h3>
+            <ul class="tag-list">
+              <li>Entra ID · MFA · PIM</li><li>RBAC &amp; IAM</li><li>Azure Key Vault</li><li>Private Endpoints</li><li>SonarQube &amp; Checkmarx</li><li>GitLeaks &amp; TruffleHog</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Networking &amp; DR</h3>
+            <ul class="tag-list">
+              <li>VNet Hub-Spoke &amp; NSG</li><li>Front Door &amp; Traffic Mgr</li><li>App Gateway &amp; Load Balancer</li><li>Bastion &amp; VPN Gateway</li><li>Azure Site Recovery</li><li>Azure Backup</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Containers, Monitoring &amp; Scripting</h3>
+            <ul class="tag-list">
+              <li>Docker · AKS · Helm</li><li>Prometheus &amp; Grafana</li><li>Azure Monitor &amp; Log Analytics</li><li>Application Insights</li><li>PowerShell · Bash · Azure CLI</li><li>Ansible · SCCM · Linux · VMware</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE GITHUB REPOSITORIES & EDUCATION -->
+    <section id="repos" class="section">
+      <div class="container">
+        <div class="section-head head-row">
+          <div>
+            <p class="eyebrow">05 // LIVE GITHUB TELEMETRY</p>
+            <h2>Public Repositories (@satya05836-hash)</h2>
+          </div>
+          <span id="repo-sync-status" class="sync-badge">Loading live GitHub data...</span>
+        </div>
+
+        <div id="repo-grid" class="repo-grid">
+          <!-- Populated dynamically from GitHub API with static fallback -->
+        </div>
+
+        <div class="education-bar">
+          <div>
+            <h3>Education</h3>
+            <p><strong>Bachelor of Technology (B.Tech) — Electronics &amp; Instrumentation Engineering</strong> · IIMT Engineering College, Meerut (UPTU/AKTU), 2014</p>
+            <p class="edu-sub">Intermediate (12th), UP Board (2009) · High School (10th), UP Board (2006)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">06 // CONNECT</p>
+          <h2>Ready for Enterprise Cloud &amp; DevSecOps Challenges</h2>
+          <p class="section-desc">
+            Open to DevSecOps, Azure Cloud Infrastructure, Platform Engineering, and Terraform IaC Architecture roles.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="mailto:satya05836@gmail.com" class="btn btn-primary">satya05836@gmail.com</a>
+          <button type="button" class="btn btn-secondary" id="btn-copy-email" data-copy="satya05836@gmail.com">Copy Email</button>
+          <a href="tel:+919758092102" class="btn btn-ghost">+91 9758092102</a>
+          <a href="https://www.linkedin.com/in/satya-prakash-saxena" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn Profile</a>
+        </div>
+        <p id="copy-toast" class="copy-toast" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Satya Prakash · DevSecOps &amp; Azure Cloud Infrastructure Engineer</p>
+      <p>Automate with Terraform · Govern with EPAC · Zero Public Exposure</p>
+    </div>
+  </footer>
+</body>
+</html>
